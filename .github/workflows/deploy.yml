@@ -34,7 +34,7 @@ jobs:
       - name: Plain pages
         run: |
           mkdir _site
-          rsync -a --exclude '.*' --exclude _site --exclude undefined-behavior --exclude README.md ./ _site/
+          rsync -a --exclude '.*' --exclude _site --exclude undefined-behavior --exclude README.md --exclude AGENTS.md --exclude CLAUDE.md ./ _site/
       - name: Build Undefined Behavior
         run: hugo --minify --source undefined-behavior --destination "$GITHUB_WORKSPACE/_site/undefined-behavior"
       - name: The site's 404 page
